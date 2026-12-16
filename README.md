@@ -1,4 +1,4 @@
-# LeirOS
+# AxonOS
 
 A small, educational, 64-bit operating system built from scratch.
 Kernel and userland in **C** (plus a little **NASM** assembly). Host-side tooling in **Go**.
