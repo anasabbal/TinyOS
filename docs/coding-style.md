@@ -1,3 +1,5 @@
+<!-- Contributor rules: define C, NASM, Go, documentation, build, testing, and review conventions. Keep examples consistent with the actual toolchain and repository. -->
+
 # Coding Style
 
 Rules for C, assembly, Go and documentation in TinyOS. The goal is code that is easy to read, hard to misuse and simple to debug. When in doubt, choose the clearer option.

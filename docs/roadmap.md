@@ -1,3 +1,5 @@
+<!-- Milestone plan: define ordered TinyOS milestones, goals, dependencies, and completion criteria. Keep status and scope consistent with the root README. -->
+
 # Roadmap
 
 The path from an empty folder to a working shell. Each milestone has one visible result. **Do not start a milestone until the previous one passes its test.**

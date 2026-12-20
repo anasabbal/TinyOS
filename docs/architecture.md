@@ -1,3 +1,5 @@
+<!-- Architecture reference: document boot flow, subsystem boundaries, dependency direction, address-space model, and interfaces between kernel layers. Update when architecture decisions change. -->
+
 # Architecture
 
 This document explains how TinyOS is structured, how the parts talk to each other, and why the main design choices were made.

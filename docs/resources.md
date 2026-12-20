@@ -1,3 +1,5 @@
+<!-- Learning resource catalogue: group authoritative references by topic and milestone; verify links and distinguish required reading from optional background. -->
+
 # Resources
 
 Everything worth reading while building TinyOS, grouped by topic. Links come from memory, so verify them if one is broken and search the title instead.

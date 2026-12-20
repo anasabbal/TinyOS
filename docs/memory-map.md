@@ -1,3 +1,5 @@
+<!-- Memory layout reference: define physical and virtual regions, page flags, address-space sharing, MMIO mappings, and invariants. Record decisions as they become final. -->
+
 # Memory Map
 
 This document defines how physical and virtual memory are organised in TinyOS. Every address used in the kernel must be consistent with this file. If you change a value, update it here first.

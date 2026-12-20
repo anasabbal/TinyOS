@@ -1,3 +1,5 @@
+<!-- Syscall ABI contract: specify register convention, numbers, arguments, errors, structures and validation rules shared by kernel and libc. Never silently reuse shipped numbers. -->
+
 # Syscall Table
 
 This document defines the system call interface between user programs and the TinyOS kernel. The user-side wrappers live in `libc/`, the kernel side in `kernel/syscall/`. Both must match this file.

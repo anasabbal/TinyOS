@@ -1,0 +1,10 @@
+# IMPLEMENTATION GUIDE — .gitignore
+# Keep generated and machine-local artifacts out of version control without hiding source.
+# Ignore build/ (all compiled objects, dependency files, images, logs and tool binaries),
+# editor/IDE swap and workspace files, and OS metadata. Add specific generated ISO/disk
+# patterns only if they can appear outside build/. Do not ignore source configs, docs,
+# test fixtures, lockfiles, or reproducible inputs. Check `git status --ignored` after
+# adding patterns so useful files remain visible to Git.
+/build/
+*.iso
+*.img

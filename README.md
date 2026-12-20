@@ -1,3 +1,5 @@
+<!-- Project guide: explain TinyOS goals, supported architecture/toolchain, repository map, build and run workflow, testing/debugging, roadmap, and links to the detailed docs. Keep claims synchronized with implemented features. -->
+
 # AxonOS
 
 A small, educational, 64-bit operating system built from scratch.
